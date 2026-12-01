@@ -2,37 +2,25 @@
 
 I'm a First Class Honours Software Development graduate, currently pursuing an MSc in Software Design with Cloud Native Computing at TUS.
 
-I'm mainly interested in backend development, particularly API design and databases. I also enjoy building full-stack applications, and recently I've been involving myself more in cloud computing, microservices and deployment.
+My main interests are backend development, particularly API design and databases. I also enjoy full-stack development and have recently been focusing more on cloud computing, microservices and containerisation. I have experience working in an Agile development team using Git, pull requests and code reviews.
+
+## Selected Projects
+
+- **[AI Career Coach](https://github.com/dtabs17/AI-Career-Coach)**: A full-stack career coaching platform built with React, Node.js and PostgreSQL. It includes explainable role recommendations, AI-assisted coaching, mock interviews and personalised learning plans. My final year project received a grade of 81%. [Live application](https://aicareercoach.dev).
+- **[AWS Scalability and Resilience](https://github.com/dtabs17/springboot-aws-scalability-resilience)**: I deployed Spring Boot microservices on AWS and tested horizontal scaling, automatic scaling and instance failure recovery. In a 400 requests-per-second test, scaling Product Service from one to two instances reduced p95 response time by approximately 37%.
+- **[Pettopia](https://github.com/dtabs17/Pettopia-Online-Pet-Store)**: A full-stack e-commerce application built with Spring Boot, React and MariaDB, with JWT authentication, role-based access, checkout, stock management and loyalty points.
+- **[Pettopia Docker Optimisation](https://github.com/dtabs17/pettopia-docker-optimisation)**: An investigation into Docker image size and build performance. Multi-stage builds reduced image size by 39.3% and average build time by 31.5%.
 
 ## Tech Stack
 
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+**Languages:** Java, C#, JavaScript, Python  
+**Frameworks:** Spring Boot, ASP.NET Core, Node.js, Express.js, React  
+**Databases:** PostgreSQL, MySQL, MariaDB, MongoDB  
+**Cloud & DevOps:** AWS, Docker, Linux, Git, GitHub Actions  
+**Testing & Tools:** JUnit, Mockito, Jest, Postman, k6
 
-### Frameworks & Backend
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-### Databases & Cloud
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-
-### Tools & Testing
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-## Koi
+[LinkedIn](https://www.linkedin.com/in/davidadebanwo/)
 
 <p align="center">
-  <img src="koi/koi.gif" width="256" alt="My GitHub activity koi" />
+  <img src="koi/koi.gif" width="128" alt="Animated koi representing my GitHub activity" />
 </p>
